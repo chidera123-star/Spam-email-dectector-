@@ -1,0 +1,172 @@
+{
+  "best_model": "Linear SVM",
+  "metrics": {
+    "Naive Bayes": {
+      "accuracy": 0.9785,
+      "f1": 0.9155,
+      "precision": 0.963,
+      "recall": 0.8725,
+      "roc_auc": 0.9874,
+      "cv_f1": 0.9222
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9713,
+      "f1": 0.8815,
+      "precision": 0.9835,
+      "recall": 0.7987,
+      "roc_auc": 0.9886,
+      "cv_f1": 0.8719
+    },
+    "Linear SVM": {
+      "accuracy": 0.9848,
+      "f1": 0.9412,
+      "precision": 0.9714,
+      "recall": 0.9128,
+      "roc_auc": 0.9905,
+      "cv_f1": 0.9521
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.05,
+      "precision": 0.7186,
+      "recall": 0.9597,
+      "f1": 0.8218
+    },
+    {
+      "threshold": 0.1,
+      "precision": 0.8393,
+      "recall": 0.9463,
+      "f1": 0.8896
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.8797,
+      "recall": 0.9329,
+      "f1": 0.9055
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.9205,
+      "recall": 0.9329,
+      "f1": 0.9267
+    },
+    {
+      "threshold": 0.25,
+      "precision": 0.9267,
+      "recall": 0.9329,
+      "f1": 0.9298
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.9392,
+      "recall": 0.9329,
+      "f1": 0.936
+    },
+    {
+      "threshold": 0.35,
+      "precision": 0.9586,
+      "recall": 0.9329,
+      "f1": 0.9456
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.9653,
+      "recall": 0.9329,
+      "f1": 0.9488
+    },
+    {
+      "threshold": 0.45,
+      "precision": 0.9716,
+      "recall": 0.9195,
+      "f1": 0.9448
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.9714,
+      "recall": 0.9128,
+      "f1": 0.9412
+    },
+    {
+      "threshold": 0.55,
+      "precision": 0.9714,
+      "recall": 0.9128,
+      "f1": 0.9412
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.971,
+      "recall": 0.8993,
+      "f1": 0.9338
+    },
+    {
+      "threshold": 0.65,
+      "precision": 0.9781,
+      "recall": 0.8993,
+      "f1": 0.9371
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.9781,
+      "recall": 0.8993,
+      "f1": 0.9371
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.9853,
+      "recall": 0.8993,
+      "f1": 0.9404
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.985,
+      "recall": 0.8792,
+      "f1": 0.9291
+    },
+    {
+      "threshold": 0.85,
+      "precision": 0.9847,
+      "recall": 0.8658,
+      "f1": 0.9214
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.9921,
+      "recall": 0.8456,
+      "f1": 0.913
+    },
+    {
+      "threshold": 0.95,
+      "precision": 1.0,
+      "recall": 0.8121,
+      "f1": 0.8963
+    }
+  ],
+  "classification_report": {
+    "Ham": {
+      "precision": 0.9866666666666667,
+      "recall": 0.9958592132505176,
+      "f1-score": 0.9912416280267903,
+      "support": 966.0
+    },
+    "Spam": {
+      "precision": 0.9714285714285714,
+      "recall": 0.912751677852349,
+      "f1-score": 0.9411764705882353,
+      "support": 149.0
+    },
+    "accuracy": 0.9847533632286996,
+    "macro avg": {
+      "precision": 0.979047619047619,
+      "recall": 0.9543054455514333,
+      "f1-score": 0.9662090493075128,
+      "support": 1115.0
+    },
+    "weighted avg": {
+      "precision": 0.9846303651505445,
+      "recall": 0.9847533632286996,
+      "f1-score": 0.9845513065394855,
+      "support": 1115.0
+    }
+  }
+}
